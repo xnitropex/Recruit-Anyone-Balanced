@@ -50,14 +50,4 @@ Temporary private-test codes only (not an allocated block):
 | 984522 | Dialogue effect | Guarded recruitment |
 | 984523 | Dialogue effect | Refusal logging |
 
-## Before public release
-
-- [ ] Verify permission to redistribute a modified standalone version of the original mod.
-- [ ] Request a block via the [Meitou number registry](https://github.com/TheIvoryDisaster/GutenStructure/blob/beta/docs/numbers.md).
-- [ ] Update all three code values together in the C# plugin and data generator.
-- [ ] Regenerate the mod, rebuild the DLL and repeat integration tests.
-- [ ] Select an appropriate source-code license and keep original mod attribution and applicable terms.
-- [ ] Prepare a Workshop-specific preview, description and release package.
-- [ ] Verify a fresh installation from a private Workshop item, then publish.
-
 This repository does not claim ownership of the original mod or grant redistribution rights to that mod.
