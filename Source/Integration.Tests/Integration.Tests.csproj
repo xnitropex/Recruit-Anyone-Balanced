@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net11.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(MeitouEngineDir)/Meitou.Core.dll" />
+    <Reference Include="$(MeitouEngineDir)/Meitou.Data.dll" />
+    <Reference Include="$(MeitouEngineDir)/Meitou.Simulation.dll" />
+    <Reference Include="$(MeitouEngineDir)/MeitouClient.dll" />
+    <Reference Include="$(MeitouEngineDir)/0Harmony.dll" />
+    <Reference Include="../RecruitStatChecker/bin/Release/net11.0/RecruitStatChecker.dll" />
+  </ItemGroup>
+</Project>

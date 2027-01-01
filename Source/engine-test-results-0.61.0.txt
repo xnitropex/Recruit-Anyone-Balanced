@@ -1,0 +1,43 @@
+PASS: engine itself parses 712 records
+PASS: dialogue pool loaded: 4998398-Recruit Anyone.mod
+PASS: engine reaches all 24 variants: 4998398-Recruit Anyone.mod
+PASS: dialogue pool loaded: 4998461-Recruit Anyone Balanced.mod
+PASS: engine reaches all 24 variants: 4998461-Recruit Anyone Balanced.mod
+PASS: dialogue pool loaded: 4998453-Recruit Anyone.mod
+PASS: engine reaches all 12 variants: 4998453-Recruit Anyone.mod
+PASS: dialogue pool loaded: 4998465-Recruit Anyone Balanced.mod
+PASS: engine reaches all 12 variants: 4998465-Recruit Anyone Balanced.mod
+PASS: dialogue pool loaded: 4998441-Recruit Anyone.mod
+PASS: engine reaches all 8 variants: 4998441-Recruit Anyone.mod
+PASS: dialogue pool loaded: 4998469-Recruit Anyone Balanced.mod
+PASS: engine reaches all 8 variants: 4998469-Recruit Anyone Balanced.mod
+PASS: weak choice blocked 4998398-Recruit Anyone.mod
+PASS: weak refusal passes 4998398-Recruit Anyone.mod
+PASS: strong choice passes 4998398-Recruit Anyone.mod
+PASS: strong refusal blocked 4998398-Recruit Anyone.mod
+PASS: weak choice blocked 4998453-Recruit Anyone.mod
+PASS: weak refusal passes 4998453-Recruit Anyone.mod
+PASS: strong choice passes 4998453-Recruit Anyone.mod
+PASS: strong refusal blocked 4998453-Recruit Anyone.mod
+PASS: weak choice blocked 4998441-Recruit Anyone.mod
+PASS: weak refusal passes 4998441-Recruit Anyone.mod
+PASS: strong choice passes 4998441-Recruit Anyone.mod
+PASS: strong refusal blocked 4998441-Recruit Anyone.mod
+PASS: temporary stat buffs/debuffs cannot cheat eligibility
+PASS: missing DLL cannot recruit 4998398-Recruit Anyone.mod
+PASS: missing DLL cannot recruit 4998453-Recruit Anyone.mod
+PASS: missing DLL cannot recruit 4998441-Recruit Anyone.mod
+PASS: actual engine method Harmony-patched
+[RecruitStatChecker] REFUSED (final check): player STR=19 ATK=12; prisoner STR=28 ATK=26
+PASS: direct effect bypass fails 4998398-Recruit Anyone.mod
+[RecruitStatChecker] REFUSED (final check): player STR=19 ATK=12; prisoner STR=28 ATK=26
+PASS: direct effect bypass fails 4998453-Recruit Anyone.mod
+[RecruitStatChecker] REFUSED (final check): player STR=19 ATK=12; prisoner STR=28 ATK=26
+PASS: direct effect bypass fails 4998441-Recruit Anyone.mod
+[RecruitStatChecker] ALLOWED: player STR=50 ATK=50; prisoner STR=28 ATK=26
+PASS: actual vanilla recruit succeeds for qualifying speaker 4998398-Recruit Anyone.mod
+[RecruitStatChecker] ALLOWED: player STR=50 ATK=50; prisoner STR=28 ATK=26
+PASS: actual vanilla recruit succeeds for qualifying speaker 4998453-Recruit Anyone.mod
+[RecruitStatChecker] ALLOWED: player STR=50 ATK=50; prisoner STR=28 ATK=26
+PASS: actual vanilla recruit succeeds for qualifying speaker 4998441-Recruit Anyone.mod
+Engine integration completed.

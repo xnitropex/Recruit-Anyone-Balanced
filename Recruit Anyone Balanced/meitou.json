@@ -1,0 +1,10 @@
+{
+  "id": "nitropex.recruitstatchecker",
+  "version": "0.1.2",
+  "apiVersion": 2,
+  "gameVersion": ">=0.60.0 <=0.61.0",
+  "assemblies": [
+    "RecruitStatChecker.dll"
+  ],
+  "entry": "RecruitStatChecker.RecruitStatCheckerMod"
+}
