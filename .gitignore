@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/__pycache__/
+.vs/
+*.dll
+*.pdb
+*.mod
+*.zip
+*.vdf
+.env
